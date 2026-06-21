@@ -1,0 +1,101 @@
+Order_ID,Date,Category,Product,Region,Sales,Quantity,Profit,Discount
+1001,2024-01-05,Electronics,Laptop,North,75000,2,15000,0.05
+1002,2024-01-08,Furniture,Chair,South,12000,5,2400,0.10
+1003,2024-01-12,Clothing,T-Shirt,East,3500,20,700,0.00
+1004,2024-01-15,Electronics,Smartphone,West,45000,3,9000,0.05
+1005,2024-01-18,Furniture,Table,North,25000,2,5000,0.10
+1006,2024-01-22,Clothing,Jeans,South,8000,10,1600,0.00
+1007,2024-01-25,Electronics,Headphones,East,6000,8,1200,0.05
+1008,2024-01-28,Furniture,Sofa,West,55000,1,11000,0.10
+1009,2024-02-02,Clothing,Jacket,North,15000,6,3000,0.05
+1010,2024-02-05,Electronics,Tablet,South,30000,4,6000,0.05
+1011,2024-02-08,Furniture,Bookshelf,East,18000,3,3600,0.10
+1012,2024-02-12,Clothing,Shoes,West,9500,12,1900,0.00
+1013,2024-02-15,Electronics,Monitor,North,22000,5,4400,0.05
+1014,2024-02-18,Furniture,Wardrobe,South,40000,2,8000,0.10
+1015,2024-02-22,Clothing,Saree,East,7000,15,1400,0.00
+1016,2024-02-25,Electronics,Printer,West,14000,3,2800,0.05
+1017,2024-02-28,Furniture,Bed,North,60000,2,12000,0.10
+1018,2024-03-03,Clothing,Shirt,South,4500,18,900,0.00
+1019,2024-03-06,Electronics,Camera,East,35000,2,7000,0.05
+1020,2024-03-10,Furniture,Dining Set,West,48000,1,9600,0.10
+1021,2024-03-13,Clothing,Kurti,North,6000,14,1200,0.00
+1022,2024-03-16,Electronics,Smartwatch,South,12000,6,2400,0.05
+1023,2024-03-20,Furniture,TV Stand,East,15000,3,3000,0.10
+1024,2024-03-23,Clothing,Trousers,West,5500,10,1100,0.00
+1025,2024-03-27,Electronics,Router,North,8000,7,1600,0.05
+1026,2024-03-30,Furniture,Office Chair,South,20000,4,4000,0.10
+1027,2024-04-02,Clothing,Dress,East,11000,8,2200,0.05
+1028,2024-04-05,Electronics,Speaker,West,9500,9,1900,0.05
+1029,2024-04-08,Furniture,Cabinet,North,32000,2,6400,0.10
+1030,2024-04-12,Clothing,Hoodie,South,7500,11,1500,0.00
+1031,2024-04-15,Electronics,Laptop,East,78000,2,15600,0.05
+1032,2024-04-18,Furniture,Chair,West,13500,5,2700,0.10
+1033,2024-04-22,Clothing,T-Shirt,North,4000,22,800,0.00
+1034,2024-04-25,Electronics,Smartphone,South,47000,3,9400,0.05
+1035,2024-04-28,Furniture,Table,East,27000,2,5400,0.10
+1036,2024-05-01,Clothing,Jeans,West,8500,10,1700,0.00
+1037,2024-05-05,Electronics,Headphones,North,6500,8,1300,0.05
+1038,2024-05-08,Furniture,Sofa,South,58000,1,11600,0.10
+1039,2024-05-12,Clothing,Jacket,East,16000,6,3200,0.05
+1040,2024-05-15,Electronics,Tablet,West,32000,4,6400,0.05
+1041,2024-05-18,Furniture,Bookshelf,North,19000,3,3800,0.10
+1042,2024-05-22,Clothing,Shoes,South,10000,12,2000,0.00
+1043,2024-05-25,Electronics,Monitor,East,23000,5,4600,0.05
+1044,2024-05-28,Furniture,Wardrobe,West,42000,2,8400,0.10
+1045,2024-06-01,Clothing,Saree,North,7500,15,1500,0.00
+1046,2024-06-04,Electronics,Printer,South,15000,3,3000,0.05
+1047,2024-06-08,Furniture,Bed,East,62000,2,12400,0.10
+1048,2024-06-11,Clothing,Shirt,West,5000,18,1000,0.00
+1049,2024-06-15,Electronics,Camera,North,37000,2,7400,0.05
+1050,2024-06-18,Furniture,Dining Set,South,50000,1,10000,0.10
+1051,2024-06-22,Clothing,Kurti,East,6500,14,1300,0.00
+1052,2024-06-25,Electronics,Smartwatch,West,13000,6,2600,0.05
+1053,2024-06-28,Furniture,TV Stand,North,16000,3,3200,0.10
+1054,2024-07-01,Clothing,Trousers,South,6000,10,1200,0.00
+1055,2024-07-05,Electronics,Router,East,8500,7,1700,0.05
+1056,2024-07-08,Furniture,Office Chair,West,21000,4,4200,0.10
+1057,2024-07-12,Clothing,Dress,North,12000,8,2400,0.05
+1058,2024-07-15,Electronics,Speaker,South,10000,9,2000,0.05
+1059,2024-07-18,Furniture,Cabinet,East,34000,2,6800,0.10
+1060,2024-07-22,Clothing,Hoodie,West,8000,11,1600,0.00
+1061,2024-07-25,Electronics,Laptop,North,80000,2,16000,0.05
+1062,2024-07-28,Furniture,Chair,South,14000,5,2800,0.10
+1063,2024-08-01,Clothing,T-Shirt,East,4200,22,840,0.00
+1064,2024-08-05,Electronics,Smartphone,West,48000,3,9600,0.05
+1065,2024-08-08,Furniture,Table,North,28000,2,5600,0.10
+1066,2024-08-12,Clothing,Jeans,South,9000,10,1800,0.00
+1067,2024-08-15,Electronics,Headphones,East,7000,8,1400,0.05
+1068,2024-08-18,Furniture,Sofa,West,60000,1,12000,0.10
+1069,2024-08-22,Clothing,Jacket,North,17000,6,3400,0.05
+1070,2024-08-25,Electronics,Tablet,South,33000,4,6600,0.05
+1071,2024-08-28,Furniture,Bookshelf,East,20000,3,4000,0.10
+1072,2024-09-01,Clothing,Shoes,West,10500,12,2100,0.00
+1073,2024-09-05,Electronics,Monitor,North,24000,5,4800,0.05
+1074,2024-09-08,Furniture,Wardrobe,South,43000,2,8600,0.10
+1075,2024-09-12,Clothing,Saree,East,8000,15,1600,0.00
+1076,2024-09-15,Electronics,Printer,West,15500,3,3100,0.05
+1077,2024-09-18,Furniture,Bed,North,63000,2,12600,0.10
+1078,2024-09-22,Clothing,Shirt,South,5200,18,1040,0.00
+1079,2024-09-25,Electronics,Camera,East,38000,2,7600,0.05
+1080,2024-09-28,Furniture,Dining Set,West,52000,1,10400,0.10
+1081,2024-10-02,Clothing,Kurti,North,7000,14,1400,0.00
+1082,2024-10-05,Electronics,Smartwatch,South,14000,6,2800,0.05
+1083,2024-10-08,Furniture,TV Stand,East,17000,3,3400,0.10
+1084,2024-10-12,Clothing,Trousers,West,6500,10,1300,0.00
+1085,2024-10-15,Electronics,Router,North,9000,7,1800,0.05
+1086,2024-10-18,Furniture,Office Chair,South,22000,4,4400,0.10
+1087,2024-10-22,Clothing,Dress,East,13000,8,2600,0.05
+1088,2024-10-25,Electronics,Speaker,West,10500,9,2100,0.05
+1089,2024-10-28,Furniture,Cabinet,North,35000,2,7000,0.10
+1090,2024-11-01,Clothing,Hoodie,South,8500,11,1700,0.00
+1091,2024-11-05,Electronics,Laptop,East,82000,2,16400,0.05
+1092,2024-11-08,Furniture,Chair,West,14500,5,2900,0.10
+1093,2024-11-12,Clothing,T-Shirt,North,4500,22,900,0.00
+1094,2024-11-15,Electronics,Smartphone,South,49000,3,9800,0.05
+1095,2024-11-18,Furniture,Table,East,29000,2,5800,0.10
+1096,2024-11-22,Clothing,Jeans,West,9500,10,1900,0.00
+1097,2024-11-25,Electronics,Headphones,North,7500,8,1500,0.05
+1098,2024-11-28,Furniture,Sofa,South,62000,1,12400,0.10
+1099,2024-12-01,Clothing,Jacket,East,18000,6,3600,0.05
+1100,2024-12-05,Electronics,Tablet,West,35000,4,7000,0.05
